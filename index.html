@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Loja de Esportes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>⚽ Loja de Esportes</h1>
+
+       
+        <p>Escolha um item esportivo:</p>
+        <label><input type="radio" name="jogo" value="1"> Bola de Futebol</label>
+        <label><input type="radio" name="jogo" value="2"> Camisa futebol Americano</label>
+        <label><input type="radio" name="jogo" value="3"> Luva de Goleiro</label>
+        <label><input type="radio" name="jogo" value="4"> Bola de tenis</label>
+        <label><input type="radio" name="jogo" value="5"> Camisa basquete</label>
+
+        <br><br>
+
+   
+        <label>Quantidade:</label>
+        <input type="number" id="quantidade" min="1">
+
+        <br><br>
+
+       
+        <button onclick="adicionar()">Adicionar ao carrinho</button>
+        <button onclick="finalizar()">Finalizar compra</button>
+
+   
+        <h2>Carrinho</h2>
+        <p id="carrinho"></p>
+
+   
+        <h2>💳 Forma de Pagamento</h2>
+        <label><input type="radio" name="pagamento" value="pix" onclick="mostrarParcelas(false)"> PIX</label>
+        <label><input type="radio" name="pagamento" value="cartao" onclick="mostrarParcelas(true)"> Cartão</label>
+        <label><input type="radio" name="pagamento" value="dinheiro" onclick="mostrarParcelas(false)"> Dinheiro</label>
+
+   
+        <div id="parcelasDiv" style="display:none; margin-top:10px;">
+            <label>Parcelas:</label>
+            <select id="parcelas">
+                <option value="1">1x (à vista)</option>
+                <option value="2">2x</option>
+                <option value="3">3x</option>
+                <option value="4">4x</option>
+                <option value="5">5x</option>
+            </select>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
